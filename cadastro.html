@@ -5,25 +5,67 @@
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <link rel="stylesheet" href="styles/style.css">
-        <title>cinemateca</title>
+        <title>piratas da dutra</title>
     </head>
     <body>
         <header>
             <div class="row_container">
-                <h1><a href="index.html">cinemateca</a></h1>
+                <h1><a href="index.html">piratas da dutra</a></h1>
                 <nav>
-                    <a href="#">acervo</a>
+                    <a href="acervo.html">acervo</a>
                     <a href="#">programação</a>
+                    <a href="#">fórum</a>
                 </nav>
             </div>
             <div class="row_container">
                 <span id="registro"><a href="registro.html">i</a></span>
             </div>
         </header>
-        <main>
+        <main style="min-height: 80vh; flex-direction: row; padding: 0;">
+            <section id="fichario">
+                <div class="column_container">
+                    <h2>Faça parte dos <span style="color: #ff0000;">piratas da dutra</span> e apoie a construção de um cinema coletivo!</h2>
+                    <form id="cad">
+                        <input id="cadNome" class="cadInput" type="text" placeholder="Insira seu nome">
+                        <input id="cadEmail" class="cadInput" type="email" placeholder="Insira um e-mail válido">
+                        <input id="cadSubmit" type="submit" value="cadastrar-se">
+                    </form>
+                    <span id="cadMensagem"></span>
+                </div>
+            </section>
+            <section id="lateral" class="capa">
+                <p><span style="font-style: italic;">São Paulo, Sociedade Anônima</span> (Luís Sérgio Person, 1965)</p>
+            </section>
         </main>
         <footer>
-            <h3>programação aplicada. 2026.</h3>
+            <div class="row_container">
+                <div class="column_container">
+                    <h3>horários</h3>
+                    <p>
+                        Laboratório de Documentário <br>
+                        de segunda-feira a sexta-feira <br>
+                        10h30 às 12h30.
+                    </p><br>
+                    <p>
+                        Café do Acervo <br>
+                        terça-feira e sexta-feira <br>
+                        10h30 às 12h30.
+                    </p><br>
+                    <p>
+                        Cineclube Guaru <br>
+                        de acordo com a programação.
+                    </p>
+                </div>
+                <div class="column_container">
+                    <h3>localização</h3>
+                    <p>Av. Salgado Filho, 3501 - Centro, Guarulhos - SP, 07115-000</p>
+                    <br>
+                    <h3>contato</h3>
+                    <p>+55 11 4002-8922</p>
+                    <p>piratasdadutra@gmail.com</p>
+                </div>
+            </div>
         </footer>
+        <script src="scripts/cadastro.js"></script>
     </body>
 </html>

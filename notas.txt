@@ -1,0 +1,22 @@
+*sites de referência
+- Cinemateca Brasileira: https://cinemateca.org.br/
+- Rarefilmm: https://rarefilmm.com/
+
+*estrutura do site
+- index
+    Informações básicas sobre a cinemateca do IFSP Campus Guarulhos, como razão de existência da cinemateca, imagens do acervo etc
+
+- acervo (R)
+    Lista de filmes do acervo;
+    Pastas, subpastas, individuais...
+
+- programação
+    Em construção...
+
+- registro (CUD)
+    Cadastro
+    Login
+
+*Paleta de cores
+1. #ff0000
+2. #757575
